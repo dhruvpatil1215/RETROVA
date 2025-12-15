@@ -70,3 +70,19 @@ It blends **cyberpunk visuals**, **advanced prompt controls**, **local galleries
 ## 🔗 API Used
 
 ### Pollinations Image API
+https://image.pollinations.ai/prompt/{PROMPT}
+
+
+**Parameters**
+- `width`
+- `height`
+- `seed`
+- `nofeed=true`
+
+---
+
+## 📦 Installation
+
+### 1️⃣ Clone or Download
+```bash
+git clone https://github.com/dhruvpatil1215/neonix-retro-ai-lab.git
